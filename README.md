@@ -1,11 +1,17 @@
 # SQL-Project
  Hospital Revenue and Patient Experience
 SQL Project Using MySQL
-1. Problem Statement
+
+1. Problem Statement:
+2. 
 How can a hospital improve revenue collection and patient satisfaction by analyzing billing, treatment costs, waiting time, and patient records?
-2. Objective
+
+4. Objective
+   
 To manage hospital data in MySQL, analyze revenue and patient experience, identify payment and service issues, and suggest improvements based on SQL findings.
-3. Tools and Concepts Used
+
+6. Tools and Concepts Used
+7. 
 Tools: MySQL, MySQL Workbench, SQL, and ERD.
 
 SQL concepts: CREATE, INSERT, SELECT, WHERE, GROUP BY, ORDER BY, HAVING, aggregate functions (COUNT, SUM, AVG), CASE, INNER JOIN, LEFT JOIN, subqueries, CTEs, and window functions (RANK, LAG, running total).
